@@ -1,0 +1,203 @@
+:root {
+    --concreto: #e9e7e3;
+    --papel: #ffffff;
+    --tinta: #000000;
+    --azul: #00098d;
+    --whatsapp: #25d366;
+    --whatsapp-oscuro: #1ebe5b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Work Sans", Arial, sans-serif;
+    background-color: var(--concreto);
+    color: var(--tinta);
+    line-height: 1.5;
+}
+
+h1,
+h2 {
+    font-family: "Anton", Impact, sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 1;
+    margin: 0;
+}
+
+/* Cabecera */
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background-color: var(--tinta);
+}
+
+.cabecera a {
+    color: var(--papel);
+    text-decoration: none;
+}
+
+.cabecera nav {
+    display: flex;
+    gap: 20px;
+}
+
+.marca {
+    font-family: "Anton", Impact, sans-serif;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+}
+
+/* Portada */
+.portada {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 72px 24px 56px;
+}
+
+.portada h1 {
+    font-size: clamp(3rem, 11vw, 7rem);
+    color: var(--azul);
+    max-width: 10ch;
+}
+
+.portada p {
+    font-size: 1.15rem;
+    max-width: 40ch;
+    margin: 20px 0 28px;
+}
+
+/* Colecciones */
+#colecciones {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px 72px;
+}
+
+#colecciones h2 {
+    font-size: 2.2rem;
+    margin-bottom: 24px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.tarjeta {
+    background-color: var(--papel);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-cuerpo {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.tarjeta h3 {
+    margin: 0 0 4px;
+    font-size: 1.15rem;
+}
+
+.tarjeta p {
+    margin: 0;
+}
+
+.precio {
+    font-family: "Anton", Impact, sans-serif;
+    font-size: 2rem;
+    color: var(--azul);
+    margin: 12px 0 16px !important;
+}
+
+.tarjeta .boton {
+    margin-top: auto;
+    text-align: center;
+}
+
+/* Botón */
+.boton {
+    display: inline-block;
+    background-color: var(--whatsapp);
+    color: var(--tinta);
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.boton:hover {
+    background-color: var(--whatsapp-oscuro);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--azul);
+    outline-offset: 3px;
+}
+
+.cabecera a:focus-visible {
+    outline-color: var(--papel);
+}
+
+/* Pie */
+.pie {
+    background-color: var(--tinta);
+    color: var(--papel);
+    text-align: center;
+    padding: 56px 24px 32px;
+}
+
+.pie h2 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.pie p {
+    margin: 0 0 24px;
+}
+
+.pie small {
+    display: block;
+    margin-top: 40px;
+    opacity: 0.6;
+}
+
+/* Celular */
+@media (max-width: 520px) {
+    .portada {
+        padding-top: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .boton {
+        transition: none;
+    }
+}
